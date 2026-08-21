@@ -1,0 +1,8 @@
+{
+  "name": "video-prompt-generator",
+  "private": true,
+  "dependencies": {
+    "@google/genai": "^1.0.0",
+    "@netlify/functions": "^3.0.0"
+  }
+}
